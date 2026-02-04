@@ -1,0 +1,15 @@
+{
+  "name": "planing-pro",
+  "createdAt": "2026-02-04T12:23:04.201Z",
+  "template": "nextjs-fullstack",
+  "version": "1.0.0",
+  "retrospectives": [],
+  "skills": [
+    "common/debugging",
+    "common/testing",
+    "react/component-patterns",
+    "react/hooks-guidelines",
+    "nextjs/app-router-patterns",
+    "prisma/schema-design"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "planing-pro",
+  "type": "fullstack",
+  "description": "planing-pro - A nextjs-fullstack project",
+  "techStack": {
+    "frontend": {
+      "framework": "nextjs",
+      "buildTool": "next",
+      "styling": "tailwind"
+    },
+    "backend": {
+      "framework": "express",
+      "language": "nodejs"
+    },
+    "database": {
+      "type": "postgresql",
+      "orm": "prisma",
+      "driver": "prisma"
+    },
+    "testing": {
+      "unit": "vitest",
+      "e2e": "playwright",
+      "integration": "vitest"
+    }
+  },
+  "agentSkills": [
+    "common/debugging",
+    "common/testing",
+    "react/component-patterns",
+    "react/hooks-guidelines",
+    "nextjs/app-router-patterns",
+    "prisma/schema-design"
+  ],
+  "createdAt": "2026-02-04",
+  "lastUpdated": "2026-02-04"
+}
